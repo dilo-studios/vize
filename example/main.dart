@@ -1,4 +1,4 @@
-import 'package:flutter/material.dart';
+import 'package:material_ui/material_ui.dart';
 import 'package:vize/vize.dart';
 
 /// Entry point for the Vize example application.
