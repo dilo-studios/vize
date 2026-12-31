@@ -1,6 +1,6 @@
 name: vize
 description: "A modern, developer-friendly Flutter package for effortless responsive UIs that match your Figma designs perfectly."
-version: 1.0.4
+version: 1.0.5
 homepage: https://github.com/dilo-studios/vize
 repository: https://github.com/dilo-studios/vize
 
@@ -11,6 +11,7 @@ environment:
 dependencies:
   flutter:
     sdk: flutter
+  material_ui: ^1.14.0
 
 dev_dependencies:
   flutter_lints: ^5.0.0
