@@ -4,6 +4,17 @@ All notable changes to the **Vize** package are documented here.
 
 The format follows [Keep a Changelog](https://keepachangelog.com/en/1.0.0/), and this project uses [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [1.0.5] - 2026-12-31
+
+Maintenance release for Flutter 3.50 and Dart 3.14. No API or behaviour changes.
+
+### Changed
+
+- `VizeLayout` now imports `package:flutter/widgets.dart` instead of the deprecated `package:flutter/material.dart`, so the library no longer depends on the in-SDK Material library.
+- README shortened; examples now import `package:material_ui/material_ui.dart`.
+
+---
+
 ## [1.0.4] - 2026-05-24
 
 ### Fixed
